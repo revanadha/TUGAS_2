@@ -15,7 +15,7 @@ public class MainApp {
         // Inisialisasi Scanner untuk membaca input dari konsol
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("=== Pengecek Tahun Kabisat ===");
+        System.out.println("=== Pengecek Tahun Kabisat ====");
         System.out.print("Masukkan tahun yang ingin Anda cek: ");
 
         // Membaca input tahun dari user
