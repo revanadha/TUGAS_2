@@ -37,7 +37,7 @@ Asumsikan semua file berada dalam satu direktori tanpa *package*:
     ```
 
 ### Contoh Sesi
-```bash
+```
     === Pengecek Tahun Kabisat === 
     Masukkan tahun yang ingin Anda cek: 2024 
     Hasil: 2024 adalah Tahun Kabisat.
